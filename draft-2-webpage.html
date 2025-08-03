@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrainHive-Educational Webpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #212529;
+    }
+
+    .hero {
+      background-color: #25C24C;
+      color: rgb(0, 0, 0);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .p {
+      font-size: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .tagline {
+      font-size: 18px;
+      color: #ffffff;
+      margin-top: 10px;
+    }
+
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 60px 20px;
+      background-color: white;
+    }
+
+    .feature {
+      background-color: #e9ecef;
+      padding: 30px;
+      border-radius: 10px;
+      width: 300px;
+      text-align: center;
+    }
+
+    .feature h3 {
+      margin-bottom: 10px;
+    }
+
+    .info {
+      background-color: #f1f3f5;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .info input[type="text"],
+    .info input[type="email"],
+    .info input[type="tel"] {
+      display: block;
+      margin: 10px auto;
+      padding: 10px;
+      font-size: 16px;
+      width: 250px;
+      border: 1px solid #ced4da;
+      border-radius: 5px;
+    }
+
+    .info button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #25C24C;
+      color: rgb(0, 0, 0);
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .dropdown-content {
+      display: none;
+      list-style-type: none;
+      padding: 0;
+      margin: 10px 0 0;
+      background-color: #f8f9fa;
+      border: 1px solid #000000;
+      border-radius: 5px;
+      text-align: left;
+  }
+
+    .dropdown-content li {
+      padding: 10px;
+      border-bottom: 1px solid #ced4da;
+  }
+
+    .dropdown-content li:last-child {
+      border-bottom: none;
+  }
+
+    .dropdown-btn {
+      margin-top: 10px;
+      padding: 10px 20px;
+      font-size: 14px;
+      background-color: #25C24C;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+  }
+
+    .dropdown-btn:hover {
+      background-color: #1e9e3e;
+  }
+  </style>
+</head>
+<body>
+
+  <div class="hero">
+    <h1>BrainHive</h1>
+    <div class="tagline"><h3>Where Bright Minds Buzz!</h3>
+  </div>
+  <div class="features"><h2>Our Features</h2>
+  <div class="features">
+    <div class="feature">
+      <h3>Interactive Lessons</h3>
+      <p>Engage with dynamic content and quizzes tailored to your level.</p>
+      <button class="dropdown-btn">Learn More</button>
+      <ul class="dropdown-content">
+        <li>Customizable lesson plans for all levels.</li>
+        <li>Interactive quizzes to reinforce learning.</li>
+        <li>Real-time feedback on your progress.</li>
+      </ul>
+    </div>
+    <div class="feature">
+      <h3>Progress Tracking</h3>
+      <p>Monitor your growth and achievements in real-time.</p>
+      <button class="dropdown-btn">Learn More</button>
+    <ul class="dropdown-content">
+      <li>Detailed analytics of your learning journey.</li>
+      <li>Track milestones and achievements.</li>
+      <li>Personalized recommendations for improvement.</li>
+    </ul>
+    </div>
+    <div class="feature">
+      <h3>Global Community</h3>
+      <p>Connect with learners and educators around the world.</p>
+      <button class="dropdown-btn">Learn More</button>
+      <ul class="dropdown-content">
+        <li>Join forums and discussion groups.</li>
+        <li>Collaborate on projects with peers globally.</li>
+        <li>Access a network of expert mentors.</li>
+      </ul>
+    </div>
+    <div class="feature">
+      <h3>Skill-Based Learning</h3>
+      <p>Choose what skill you want to master from languages to coding and get matched with skill trees that adapt to your learning pace.</p>
+      <button class="dropdown-btn">Learn More</button>
+    <ul class="dropdown-content">
+      <li>Adaptive learning paths for various skills.</li>
+      <li>Hands-on projects to apply your knowledge.</li>
+      <li>Certifications to showcase your expertise.</li>
+    </ul>
+    </div>
+  </div>
+
+  <div class="info">
+    <h3>Early Access</h3>
+    <p>Be among the first to experience BrainHive.</p>
+    <p>Enter your details below:</p>
+    <input type="text" placeholder="Full Name" />
+    <input type="email" placeholder="Email Address" />
+    <input type="tel" placeholder="Phone Number" />
+    <input type="text" placeholder="Current Occupation" />
+    <button>Inform Me</button>
+  </div>
+  <script>
+    document.querySelectorAll('.dropdown-btn').forEach(button => {
+      button.addEventListener('click', () => {const dropdown = button.nextElementSibling;
+        dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+
+</body>
+</html>
+
